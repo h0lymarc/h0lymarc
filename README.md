@@ -1,8 +1,17 @@
 # Hi, I'm Marc Pelobello 👋
 
-I'm a developer who works with **Go, Java, Kotlin, Python, C/C++ and Rust**.
+**Test System Technician at Analog Devices, Inc.**
 
-## 🧰 Languages
+I keep semiconductor test systems up and running, and I like building things close to the hardware. My interests are **embedded systems**, **circuit design** and **debugging**.
+
+## 🔧 Test Systems I Maintain and Repair
+
+- National Instruments
+- ETS-364
+- ETS-800
+- ETS-88
+
+## 💻 Languages
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -14,11 +23,17 @@ I'm a developer who works with **Go, Java, Kotlin, Python, C/C++ and Rust**.
 
 ## 🛠️ Tools
 
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge)
 ![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white)
-![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00878F?style=for-the-badge&logo=arduino&logoColor=white)
 
-## 📫 Find me
+## ⚡ Interests
 
-- GitHub: [@h0lymarc](https://github.com/h0lymarc)
+- Embedded systems
+- Circuit design
+- Hardware and software debugging
+
+## 📫 Find Me
+
+GitHub: [@h0lymarc](https://github.com/h0lymarc)
