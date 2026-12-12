@@ -30,7 +30,7 @@ I keep semiconductor test systems up and running, and I like building things clo
 
 ## ⚡ Interests
 
-- Embedded systems
+- Embedded systems/Microcontrollers
 - Circuit design
 - Hardware and software debugging
 
