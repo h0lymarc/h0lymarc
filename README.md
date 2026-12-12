@@ -6,7 +6,7 @@ I keep semiconductor test systems up and running, and I like building things clo
 
 ## 🔧 Test Systems I Maintain and Repair
 
-- National Instruments
+- National Instruments STS
 - ETS-364
 - ETS-800
 - ETS-88
