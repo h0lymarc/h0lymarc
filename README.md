@@ -31,6 +31,7 @@ My interests include **embedded systems**, **circuit design**, and **hardware/so
 ![Proteus](https://img.shields.io/badge/Proteus-1C79B3?style=for-the-badge)
 ![EasyEDA](https://img.shields.io/badge/EasyEDA-1765F6?style=for-the-badge)
 ![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
 
 ## ⚡ Interests
 
