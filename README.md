@@ -1,8 +1,7 @@
 # Hi, I'm Marc Pelobello 👋
 
 ### Test System Technician at 
-
-[![Analog Devices](https://img.shields.io/badge/Analog%20Devices-005EB8?style=for-the-badge&logo=analogdevices&logoColor=white)](https://www.analog.com/)
+[![Analog Devices](https://img.shields.io/badge/▶Analog%20Devices-005EB8?style=for-the-badge&logo=analogdevices&logoColor=white)](https://www.analog.com/)
 
 I keep semiconductor test systems up and running, and I enjoy building things close to the hardware.
 
