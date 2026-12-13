@@ -2,38 +2,36 @@
 
 **Test System Technician at Analog Devices, Inc.**
 
-I keep semiconductor test systems up and running, and I like building things close to the hardware. My interests are **embedded systems**, **circuit design** and **debugging**.
+I keep semiconductor test systems up and running, and I like building things close to the hardware. My interests are **embedded systems**, **circuit design**, and **debugging**.
 
-## 🔧 Test Systems I Maintain and Repair
-
+### 🔧 Test Systems I Maintain and Repair
 - National Instruments STS
 - ETS-364
 - ETS-800
 - ETS-88
 
-## 💻 Languages
+### 💻 Languages
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white
+https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white
+https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
+https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black
+https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white
+https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white
+https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white
 
-## 🛠️ Tools
+### 🛠️ Tools
 
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white)
-![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white
+https://img.shields.io/badge/Proteus-1C79B3?style=for-the-badge
+https://img.shields.io/badge/EasyEDA-1765F6?style=for-the-badge
+https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white
 
-## ⚡ Interests
+### ⚡ Interests
+- Embedded Systems / Microcontrollers
+- Circuit Design
+- Hardware and Software Debugging
 
-- Embedded systems/Microcontrollers
-- Circuit design
-- Hardware and software debugging
+### 📫 Find Me
 
-## 📫 Find Me
-
-GitHub: [@h0lymarc](https://github.com/h0lymarc)
+https://img.shields.io/badge/GitHub-h0lymarc-181717?style=for-the-badge&logo=github&logoColor=white](https://github.com/h0lymarc)
